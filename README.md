@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=900&color=FACC15&center=true&vCenter=true&width=560&lines=Full+Stack+Engineer;Java+%C2%B7+Spring+Boot+%C2%B7+Node.js;Scaling+Ideas+into+Systems;Code+with+Purpose" alt="Full Stack Engineer · Java · Spring Boot · Node.js" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=900&color=FACC15&center=true&vCenter=true&width=560&lines=Full+Stack+Engineer;Java+%C2%B7+Spring+Boot+%C2%B7+Node.js;Scaling+Ideas+into+Systems;Code+with+Purpose" alt="Full Stack Engineer · Java · Node.js" />
 </p>
 
 <p align="center">
