@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=900&color=FACC15&center=true&vCenter=true&width=560&lines=Full+Stack+Engineer;Java+%C2%B7+Node.js;Scaling+Ideas+into+Systems;Code+with+Purpose" alt="Full Stack Engineer · Java · Node.js" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=900&color=FACC15&center=true&vCenter=true&width=560&lines=Full+Stack+Engineer;Node.js+%C2%B7+Java+%C2%B7+Python;Scaling+Ideas+into+Systems;Code+with+Purpose" alt="Full Stack Engineer · Node.js · Java · Python" />
 </p>
 
 <p align="center">
@@ -29,11 +29,10 @@
 
 ## 🟡 About Me
 
-
-🖤 Backend-focused: **Java (Spring Boot)** and **Node.js (TypeScript)**,  
-🟡 event-driven microservices over RabbitMQ & Kafka,  
+🖤 Backend-focused: **Node.js & TypeScript** at the core, with Java and Python,  
+🟡 event-driven microservices over Kafka & RabbitMQ,  
 🖤 clean APIs and scalable architecture,  
-🟡 and meaningful products.
+🟡 and meaningful products with React & Next.js.
 
 I like building things that **work under pressure**, not just in demos.
 
@@ -42,7 +41,7 @@ I like building things that **work under pressure**, not just in demos.
 ## ⚙️ Tech Arsenal
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,ts,js,python,fastapi,kotlin,cpp,react,nextjs,angular,tailwind,express,postgres,mysql,mongodb,redis,rabbitmq,kafka,docker&theme=dark&perline=8" alt="Tech stack: Java, Node.js, TypeScript, Python, FastAPI, Kotlin, React, Next.js, PostgreSQL, Redis, RabbitMQ, Kafka, Docker" />
+  <img src="https://skillicons.dev/icons?i=nodejs,ts,js,express,react,nextjs,tailwind,postgres,mongodb,mysql,redis,kafka,rabbitmq,docker,java,spring,python,fastapi,kotlin,cpp&theme=dark&perline=10" alt="Tech stack: Node.js, TypeScript, JavaScript, Express, React, Next.js, PostgreSQL, MongoDB, Redis, Kafka, RabbitMQ, Docker, Java, Spring Boot, Python, FastAPI, Kotlin" />
 </p>
 
 ---
